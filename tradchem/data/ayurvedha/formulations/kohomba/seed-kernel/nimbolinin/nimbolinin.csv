@@ -1,0 +1,2 @@
+name,smiles,pubchem_cid,molecular_formula,molecular_weight,chembl_id,inchikey,rank,uniprot_id,protein_acronym,protein_name,method,score,evidence_type,best_structure,structure_db,species,taxonomy_id,go_terms,diseases,source
+nimbolinin,CC=C(C)C(=O)OC1C2C3C(CO2)(C(CC(C3(C4C1(C5=C(C(CC5OC(C4)O)C6=CC=CO6)C)C)C)OC(=O)C)OC(=O)C)C,6440564,C35H46O10,626.7,,AMWGLRNNROPNBO-JKXNYECQSA-N,,,,,,,,,,,,,,

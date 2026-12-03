@@ -1,0 +1,2 @@
+name,smiles,pubchem_cid,molecular_formula,molecular_weight,chembl_id,inchikey,rank,uniprot_id,protein_acronym,protein_name,method,score,evidence_type,best_structure,structure_db,species,taxonomy_id,go_terms,diseases,source
+sodium nimbinate,CC1=C2C(CC1C3=COC=C3)OC4C2(C(C5(C(C4O)C(C=CC5=O)(C)C(=O)OC)C)CC(=O)[O-])C.[Na+],23675951,C27H31NaO8,506.5,CHEMBL2028318,GLAUEFPTUIGUTE-UHFFFAOYSA-M,,,,,,,,,,,,,,

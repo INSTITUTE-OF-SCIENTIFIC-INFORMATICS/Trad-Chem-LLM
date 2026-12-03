@@ -1,0 +1,2 @@
+name,smiles,pubchem_cid,molecular_formula,molecular_weight,chembl_id,inchikey,rank,uniprot_id,protein_acronym,protein_name,method,score,evidence_type,best_structure,structure_db,species,taxonomy_id,go_terms,diseases,source
+salanin,CC=C(C)C(=O)OC1CC(C2(COC3C2C1(C(C4(C3OC5C4=C(C(C5)C6=COC=C6)C)C)CC(=O)OC)C)C)OC(=O)C,6437066,C34H44O9,596.7,CHEMBL3823041,CJHBVBNPNXOWBA-REXVOHEDSA-N,,,,,,,,,,,,,,

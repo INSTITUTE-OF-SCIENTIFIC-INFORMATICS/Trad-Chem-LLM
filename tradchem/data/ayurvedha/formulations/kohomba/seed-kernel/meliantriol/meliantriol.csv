@@ -1,0 +1,2 @@
+name,smiles,pubchem_cid,molecular_formula,molecular_weight,chembl_id,inchikey,rank,uniprot_id,protein_acronym,protein_name,method,score,evidence_type,best_structure,structure_db,species,taxonomy_id,go_terms,diseases,source
+Meliantriol,CC1(C(CCC2(C1CC=C3C2CCC4(C3(CCC4C5CC(OC5O)C(C(C)(C)O)O)C)C)C)O)C,101650343,C30H50O5,490.7,,IKJQENAHDRKFKL-JJDPDEBESA-N,,,,,,,,,,,,,,

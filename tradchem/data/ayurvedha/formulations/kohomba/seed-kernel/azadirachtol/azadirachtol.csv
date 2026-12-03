@@ -1,0 +1,2 @@
+name,smiles,pubchem_cid,molecular_formula,molecular_weight,chembl_id,inchikey,rank,uniprot_id,protein_acronym,protein_name,method,score,evidence_type,best_structure,structure_db,species,taxonomy_id,go_terms,diseases,source
+azadirachtol,CC12C3CC(C1(O2)C4(C5C(OCC56C(CC(C7(C6C(C4O)OC7)C(=O)OC)O)O)C(=O)OC)C)OC8C3(C=CO8)O,23256847,C28H36O13,580.6,CHEMBL504505,KPVJTWLSYIGGCU-KZBRQISASA-N,,,,,,,,,,,,,,

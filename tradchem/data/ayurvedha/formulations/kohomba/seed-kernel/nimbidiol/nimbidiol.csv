@@ -1,0 +1,2 @@
+name,smiles,pubchem_cid,molecular_formula,molecular_weight,chembl_id,inchikey,rank,uniprot_id,protein_acronym,protein_name,method,score,evidence_type,best_structure,structure_db,species,taxonomy_id,go_terms,diseases,source
+Nimbidiol,CC1(CCCC2(C1CC(=O)C3=CC(=C(C=C32)O)O)C)C,11334829,C17H22O3,274.35,CHEMBL202413,JMBKXUYCBVKSSY-DOTOQJQBSA-N,,,,,,,,,,,,,,

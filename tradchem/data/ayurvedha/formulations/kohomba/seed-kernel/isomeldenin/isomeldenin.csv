@@ -1,0 +1,2 @@
+name,smiles,pubchem_cid,molecular_formula,molecular_weight,chembl_id,inchikey,rank,uniprot_id,protein_acronym,protein_name,method,score,evidence_type,best_structure,structure_db,species,taxonomy_id,go_terms,diseases,source
+isomeldenin,CC(=O)OC1C(C2C(C(=O)CCC2(C3C1(C4=CCC(C4(CC3)C)C5=COC=C5)C)C)(C)C)O,76316558,C28H38O5,454.6,CHEMBL2288863,KRGKDQUGJXDINQ-GOSWNXTOSA-N,,,,,,,,,,,,,,
