@@ -1,0 +1,219 @@
+{
+  "medicine": "",
+  "system": "",
+  "plant": "",
+  "plant_type": "",
+  "part_used": "",
+  "family": "",
+  "common_name": "",
+  "chemical_name": "Di-n-octyl phthalate",
+  "smiles": "CCCCCCCCOC(=O)C1=CC=CC=C1C(=O)OCCCCCCCC",
+  "pubchem_cid": "8346",
+  "diseases": [],
+  "targets": [
+    {
+      "uniprot_id": "P35503",
+      "protein_name": "UDP-glucuronosyltransferase 1A3",
+      "protein_acronym": "UGT1A3",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "hepatocyte"
+      ],
+      "best_structure": "AlphaFold:AF-P35503-F1",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0015020 glucuronosyltransferase activity"
+      ],
+      "protein_diseases": [],
+      "method": "literature",
+      "score": "",
+      "source_ref": "pmid:26547877"
+    },
+    {
+      "uniprot_id": "P00352",
+      "protein_name": "Aldehyde dehydrogenase 1A1",
+      "protein_acronym": "ALDH1A1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "hepatocyte"
+      ],
+      "best_structure": "PDB:7JWT",
+      "other_structures": [
+        "PDB:4WB9"
+      ],
+      "go_terms": [
+        "GO:0004029 aldehyde dehydrogenase (NAD+) activity"
+      ],
+      "protein_diseases": [],
+      "method": "assay",
+      "score": 25.1189,
+      "source_ref": "CMAUP via PlantaeDB; https://plantaedb.com/compounds/dioctyl-phthalate; accessed 2026-11-28; potency 25118.9 nM (converted to micromolar); exact endpoint not specified"
+    },
+    {
+      "uniprot_id": "P08684",
+      "protein_name": "Cytochrome P450 3A4",
+      "protein_acronym": "CYP3A4",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "hepatocyte",
+        "proximal tubular cell"
+      ],
+      "best_structure": "PDB:6BD7",
+      "other_structures": [
+        "PDB:1W0E"
+      ],
+      "go_terms": [
+        "GO:0020037 heme binding"
+      ],
+      "protein_diseases": [],
+      "method": "assay",
+      "score": 9.03,
+      "source_ref": "DEDUCT/ToxCast; https://cb.imsc.res.in/deduct/toxcast/eZKFfI9pb25o; accessed 2026-11-28; TOX21_p450_CYP3A4_Antagonist; AC50 micromolar; loss"
+    },
+    {
+      "uniprot_id": "P11712",
+      "protein_name": "Cytochrome P450 2C9",
+      "protein_acronym": "CYP2C9",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "hepatocyte"
+      ],
+      "best_structure": "PDB:1R9O",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0020037 heme binding"
+      ],
+      "protein_diseases": [],
+      "method": "assay",
+      "score": 30.34,
+      "source_ref": "DEDUCT/ToxCast; https://cb.imsc.res.in/deduct/toxcast/eZKFfI9pb25o; accessed 2026-11-28; TOX21_p450_CYP2C9_Antagonist; AC50 micromolar; loss"
+    },
+    {
+      "uniprot_id": "P05177",
+      "protein_name": "Cytochrome P450 1A2",
+      "protein_acronym": "CYP1A2",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "hepatocyte"
+      ],
+      "best_structure": "PDB:2HI4",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0020037 heme binding"
+      ],
+      "protein_diseases": [],
+      "method": "assay",
+      "score": 37.32,
+      "source_ref": "DEDUCT/ToxCast; https://cb.imsc.res.in/deduct/toxcast/eZKFfI9pb25o; accessed 2026-11-28; TOX21_p450_CYP1A2_Antagonist; AC50 micromolar; loss"
+    },
+    {
+      "uniprot_id": "P33261",
+      "protein_name": "Cytochrome P450 2C19",
+      "protein_acronym": "CYP2C19",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "hepatocyte"
+      ],
+      "best_structure": "PDB:4GQS",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0020037 heme binding"
+      ],
+      "protein_diseases": [],
+      "method": "assay",
+      "score": 43.51,
+      "source_ref": "DEDUCT/ToxCast; https://cb.imsc.res.in/deduct/toxcast/eZKFfI9pb25o; accessed 2026-11-28; TOX21_p450_CYP2C19_Antagonist; AC50 micromolar; loss"
+    },
+    {
+      "uniprot_id": "P10635",
+      "protein_name": "Cytochrome P450 2D6",
+      "protein_acronym": "CYP2D6",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "hepatocyte",
+        "enterocyte"
+      ],
+      "best_structure": "PDB:4WNU",
+      "other_structures": [
+        "PDB:4WNT"
+      ],
+      "go_terms": [
+        "GO:0020037 heme binding"
+      ],
+      "protein_diseases": [],
+      "method": "assay",
+      "score": 90.02,
+      "source_ref": "DEDUCT/ToxCast; https://cb.imsc.res.in/deduct/toxcast/eZKFfI9pb25o; accessed 2026-11-28; TOX21_p450_CYP2D6_Antagonist; AC50 micromolar; loss"
+    },
+    {
+      "uniprot_id": "O75469",
+      "protein_name": "Nuclear receptor subfamily 1 group I member 2",
+      "protein_acronym": "NR1I2",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "hepatocyte",
+        "enterocyte"
+      ],
+      "best_structure": "PDB:1M13",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0004879 nuclear receptor activity"
+      ],
+      "protein_diseases": [],
+      "method": "assay",
+      "score": 5.64,
+      "source_ref": "DEDUCT/ToxCast; https://cb.imsc.res.in/deduct/toxcast/eZKFfI9pb25o; accessed 2026-11-28; ATG_PXRE_CIS; AC50 micromolar; activatory reporter response"
+    },
+    {
+      "uniprot_id": "P03372",
+      "protein_name": "Estrogen receptor",
+      "protein_acronym": "ESR1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "breast hormone-responsive cell",
+        "endometrial stromal cell"
+      ],
+      "best_structure": "PDB:3ERT",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0004879 nuclear receptor activity"
+      ],
+      "protein_diseases": [
+        "estrogen resistance"
+      ],
+      "method": "assay",
+      "score": 17.77,
+      "source_ref": "DEDUCT/ToxCast; https://cb.imsc.res.in/deduct/toxcast/eZKFfI9pb25o; accessed 2026-11-28; TOX21_ERa_BLA_Antagonist_ratio; AC50 micromolar; loss"
+    },
+    {
+      "uniprot_id": "P37231",
+      "protein_name": "Peroxisome proliferator-activated receptor gamma",
+      "protein_acronym": "PPARG",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "adipocyte"
+      ],
+      "best_structure": "PDB:3SZ1",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0004879 nuclear receptor activity"
+      ],
+      "protein_diseases": [
+        "familial partial lipodystrophy type 3"
+      ],
+      "method": "assay",
+      "score": 38.42,
+      "source_ref": "DEDUCT/ToxCast; https://cb.imsc.res.in/deduct/toxcast/eZKFfI9pb25o; accessed 2026-11-28; ATG_PPARg_TRANS; AC50 micromolar; gain reporter response"
+    }
+  ]
+}

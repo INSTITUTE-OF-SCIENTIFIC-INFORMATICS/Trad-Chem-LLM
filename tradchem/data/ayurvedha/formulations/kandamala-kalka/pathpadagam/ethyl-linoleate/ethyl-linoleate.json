@@ -1,0 +1,238 @@
+{
+  "medicine": "",
+  "system": "",
+  "plant": "",
+  "plant_type": "",
+  "part_used": "",
+  "family": "",
+  "common_name": "",
+  "chemical_name": "Ethyl linoleate",
+  "smiles": "CCCCC/C=C\\C/C=C\\CCCCCCCC(=O)OCC",
+  "pubchem_cid": "5282184",
+  "diseases": [],
+  "targets": [
+    {
+      "uniprot_id": "P35354",
+      "protein_name": "Prostaglandin G/H synthase 2",
+      "protein_acronym": "PTGS2",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "neutrophil",
+        "monocyte",
+        "mast cell"
+      ],
+      "best_structure": "PDB:5IKR",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0004666 prostaglandin-endoperoxide synthase activity"
+      ],
+      "protein_diseases": [],
+      "method": "Super-PRED",
+      "score": 98.71,
+      "source_ref": "PlantaeDB Super-PRED https://plantaedb.com/compounds/ethyl-linoleate (accessed 2026-12-03; probability 98.71%; model accuracy 89.63%; predicted, not binding assay)"
+    },
+    {
+      "uniprot_id": "Q9Y345",
+      "protein_name": "Sodium- and chloride-dependent glycine transporter 2",
+      "protein_acronym": "SLC6A5",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "glycinergic inhibitory neuron"
+      ],
+      "best_structure": "PDB:9WC6",
+      "other_structures": [
+        "PDB:9WBR",
+        "PDB:9W8Q"
+      ],
+      "go_terms": [
+        "GO:0015375 glycine:sodium symporter activity"
+      ],
+      "protein_diseases": [
+        "Hyperekplexia"
+      ],
+      "method": "Super-PRED",
+      "score": 98.39,
+      "source_ref": "PlantaeDB Super-PRED https://plantaedb.com/compounds/ethyl-linoleate (accessed 2026-12-03; probability 98.39%; model accuracy 99.17%; predicted, not binding assay)"
+    },
+    {
+      "uniprot_id": "P19838",
+      "protein_name": "Nuclear factor NF-kappa-B p105 subunit",
+      "protein_acronym": "NFKB1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "neutrophil",
+        "mast cell",
+        "mononuclear phagocyte"
+      ],
+      "best_structure": "PDB:1SVC",
+      "other_structures": [
+        "PDB:3GUT"
+      ],
+      "go_terms": [
+        "GO:0000978 RNA polymerase II proximal promoter sequence-specific DNA binding"
+      ],
+      "protein_diseases": [],
+      "method": "Super-PRED",
+      "score": 93.35,
+      "source_ref": "PlantaeDB Super-PRED https://plantaedb.com/compounds/ethyl-linoleate (accessed 2026-12-03; probability 93.35%; model accuracy 96.09%; predicted, not binding assay)"
+    },
+    {
+      "uniprot_id": "P23141",
+      "protein_name": "Liver carboxylesterase 1",
+      "protein_acronym": "CES1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "hepatocyte",
+        "monocyte"
+      ],
+      "best_structure": "PDB:1YAJ",
+      "other_structures": [
+        "PDB:1MX1",
+        "PDB:2H7C"
+      ],
+      "go_terms": [
+        "GO:0004771 sterol ester esterase activity"
+      ],
+      "protein_diseases": [],
+      "method": "Super-PRED",
+      "score": 93.25,
+      "source_ref": "PlantaeDB Super-PRED https://plantaedb.com/compounds/ethyl-linoleate (accessed 2026-12-03; probability 93.25%; model accuracy 85.94%; predicted, not binding assay)"
+    },
+    {
+      "uniprot_id": "O95749",
+      "protein_name": "Geranylgeranyl pyrophosphate synthase",
+      "protein_acronym": "GGPS1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "early spermatid",
+        "late spermatid"
+      ],
+      "best_structure": "PDB:9ZB9",
+      "other_structures": [
+        "PDB:9ZBA"
+      ],
+      "go_terms": [
+        "GO:0004659 prenyltransferase activity"
+      ],
+      "protein_diseases": [
+        "Muscular dystrophy, congenital hearing loss, and ovarian insufficiency syndrome"
+      ],
+      "method": "Super-PRED",
+      "score": 93.24,
+      "source_ref": "PlantaeDB Super-PRED https://plantaedb.com/compounds/ethyl-linoleate (accessed 2026-12-03; probability 93.24%; model accuracy 92.08%; predicted, not binding assay)"
+    },
+    {
+      "uniprot_id": "P07339",
+      "protein_name": "Cathepsin D",
+      "protein_acronym": "CTSD",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "macrophage",
+        "enterocyte"
+      ],
+      "best_structure": "PDB:6QBG",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0004190 aspartic-type endopeptidase activity"
+      ],
+      "protein_diseases": [
+        "Neuronal ceroid lipofuscinosis"
+      ],
+      "method": "Super-PRED",
+      "score": 90.95,
+      "source_ref": "PlantaeDB Super-PRED https://plantaedb.com/compounds/ethyl-linoleate (accessed 2026-12-03; probability 90.95%; model accuracy 98.95%; predicted, not binding assay)"
+    },
+    {
+      "uniprot_id": "Q6V1X1",
+      "protein_name": "Dipeptidyl peptidase 8",
+      "protein_acronym": "DPP8",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [],
+      "best_structure": "PDB:6HP8",
+      "other_structures": [
+        "PDB:7A3J",
+        "PDB:6TRX"
+      ],
+      "go_terms": [
+        "GO:0008239 dipeptidyl-peptidase activity"
+      ],
+      "protein_diseases": [],
+      "method": "Super-PRED",
+      "score": 89.87,
+      "source_ref": "PlantaeDB Super-PRED https://plantaedb.com/compounds/ethyl-linoleate (accessed 2026-12-03; probability 89.87%; model accuracy 97.21%; predicted, not binding assay)"
+    },
+    {
+      "uniprot_id": "Q86TI2",
+      "protein_name": "Dipeptidyl peptidase 9",
+      "protein_acronym": "DPP9",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "natural killer cell",
+        "T cell"
+      ],
+      "best_structure": "PDB:9GOD",
+      "other_structures": [
+        "PDB:7SVL",
+        "PDB:6EOR"
+      ],
+      "go_terms": [
+        "GO:0008239 dipeptidyl-peptidase activity"
+      ],
+      "protein_diseases": [],
+      "method": "Super-PRED",
+      "score": 89.53,
+      "source_ref": "PlantaeDB Super-PRED https://plantaedb.com/compounds/ethyl-linoleate (accessed 2026-12-03; probability 89.53%; model accuracy 96.95%; predicted, not binding assay)"
+    },
+    {
+      "uniprot_id": "Q99500",
+      "protein_name": "Sphingosine 1-phosphate receptor 3",
+      "protein_acronym": "S1PR3",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "smooth muscle cell",
+        "fibroblast"
+      ],
+      "best_structure": "PDB:9WP9",
+      "other_structures": [
+        "PDB:9L74",
+        "PDB:7C4S"
+      ],
+      "go_terms": [
+        "GO:0038036 sphingosine-1-phosphate receptor activity"
+      ],
+      "protein_diseases": [],
+      "method": "Super-PRED",
+      "score": 85.64,
+      "source_ref": "PlantaeDB Super-PRED https://plantaedb.com/compounds/ethyl-linoleate (accessed 2026-12-03; probability 85.64%; model accuracy 97.29%; predicted, not binding assay)"
+    },
+    {
+      "uniprot_id": "Q13887",
+      "protein_name": "Krueppel-like factor 5",
+      "protein_acronym": "KLF5",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "squamous epithelial cell",
+        "basal epithelial cell"
+      ],
+      "best_structure": "AlphaFold:AF-Q13887-F1",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0000981 DNA-binding transcription factor activity, RNA polymerase II-specific"
+      ],
+      "protein_diseases": [],
+      "method": "Super-PRED",
+      "score": 85.23,
+      "source_ref": "PlantaeDB Super-PRED https://plantaedb.com/compounds/ethyl-linoleate (accessed 2026-12-03; probability 85.23%; model accuracy 86.33%; predicted, not binding assay)"
+    }
+  ]
+}
