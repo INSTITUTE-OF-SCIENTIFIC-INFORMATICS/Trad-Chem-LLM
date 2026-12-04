@@ -1,0 +1,224 @@
+{
+  "medicine": "",
+  "system": "",
+  "plant": "",
+  "plant_type": "",
+  "part_used": "",
+  "family": "",
+  "common_name": "",
+  "chemical_name": "4-Ethenyl-2-methoxyphenol",
+  "smiles": "COC1=C(C=CC(=C1)C=C)O",
+  "pubchem_cid": "332",
+  "diseases": [],
+  "targets": [
+    {
+      "uniprot_id": "P00533",
+      "protein_name": "Epidermal growth factor receptor",
+      "protein_acronym": "EGFR",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "keratinocyte"
+      ],
+      "best_structure": "PDB:1M17",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0004713 protein tyrosine kinase activity",
+        "GO:0004714 transmembrane receptor protein tyrosine kinase activity"
+      ],
+      "protein_diseases": [
+        "lung cancer"
+      ],
+      "method": "literature",
+      "score": "",
+      "source_ref": "doi:10.1007/s10529-017-2475-2 (PMID:29164418; cellular inhibition and docking; no comparable probability)"
+    },
+    {
+      "uniprot_id": "P27695",
+      "protein_name": "DNA repair nuclease/redox regulator APEX1",
+      "protein_acronym": "APEX1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [],
+      "best_structure": "PDB:4IEM",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0006284 base-excision repair",
+        "GO:0006281 DNA repair"
+      ],
+      "protein_diseases": [],
+      "method": "Super-PRED",
+      "score": 97.98,
+      "source_ref": "PlantaeDB (Super-PRED precomputed prediction probability, percent); https://plantaedb.com/compounds/2-methoxy-4-vinylphenol; accessed 2026-12-02"
+    },
+    {
+      "uniprot_id": "P21397",
+      "protein_name": "Amine oxidase [flavin-containing] A",
+      "protein_acronym": "MAOA",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "enterocyte"
+      ],
+      "best_structure": "PDB:2Z5X",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0042429 serotonin catabolic process"
+      ],
+      "protein_diseases": [
+        "Brunner syndrome"
+      ],
+      "method": "Super-PRED",
+      "score": 93.74,
+      "source_ref": "PlantaeDB (Super-PRED precomputed prediction probability, percent); https://plantaedb.com/compounds/2-methoxy-4-vinylphenol; accessed 2026-12-02"
+    },
+    {
+      "uniprot_id": "P19838",
+      "protein_name": "Nuclear factor NF-kappa-B p105 subunit",
+      "protein_acronym": "NFKB1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "neutrophil"
+      ],
+      "best_structure": "PDB:1SVC",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0038061 non-canonical NF-kappaB signal transduction"
+      ],
+      "protein_diseases": [
+        "Immunodeficiency, common variable, 12, with autoimmunity"
+      ],
+      "method": "Super-PRED",
+      "score": 91.72,
+      "source_ref": "PlantaeDB (Super-PRED precomputed prediction probability, percent); https://plantaedb.com/compounds/2-methoxy-4-vinylphenol; accessed 2026-12-02"
+    },
+    {
+      "uniprot_id": "O15164",
+      "protein_name": "Transcription intermediary factor 1-alpha",
+      "protein_acronym": "TRIM24",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "neutrophil"
+      ],
+      "best_structure": "PDB:5H1T",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0042393 histone binding"
+      ],
+      "protein_diseases": [],
+      "method": "Super-PRED",
+      "score": 91.4,
+      "source_ref": "PlantaeDB (Super-PRED precomputed prediction probability, percent); https://plantaedb.com/compounds/2-methoxy-4-vinylphenol; accessed 2026-12-02"
+    },
+    {
+      "uniprot_id": "Q13887",
+      "protein_name": "Krueppel-like factor 5",
+      "protein_acronym": "KLF5",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "keratinocyte"
+      ],
+      "best_structure": "PDB:2EBT",
+      "other_structures": [
+        "AlphaFold:AF-Q13887-F1"
+      ],
+      "go_terms": [
+        "GO:0003700 DNA-binding transcription factor activity",
+        "GO:0008270 zinc ion binding"
+      ],
+      "protein_diseases": [],
+      "method": "Super-PRED",
+      "score": 90.77,
+      "source_ref": "PlantaeDB (Super-PRED precomputed prediction probability, percent); https://plantaedb.com/compounds/2-methoxy-4-vinylphenol; accessed 2026-12-02"
+    },
+    {
+      "uniprot_id": "P02766",
+      "protein_name": "Transthyretin",
+      "protein_acronym": "TTR",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "hepatocyte"
+      ],
+      "best_structure": "PDB:6E6Z",
+      "other_structures": [
+        "PDB:3TCT"
+      ],
+      "go_terms": [
+        "GO:0042562 hormone binding",
+        "GO:0001523 retinoid metabolic process"
+      ],
+      "protein_diseases": [
+        "Transthyretin amyloidosis",
+        "Dystransthyretinemic hyperthyroxinemia"
+      ],
+      "method": "Super-PRED",
+      "score": 89.71,
+      "source_ref": "PlantaeDB (Super-PRED precomputed prediction probability, percent); https://plantaedb.com/compounds/2-methoxy-4-vinylphenol; accessed 2026-12-02"
+    },
+    {
+      "uniprot_id": "P28335",
+      "protein_name": "5-hydroxytryptamine receptor 2C",
+      "protein_acronym": "HTR2C",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "choroid plexus epithelial cell"
+      ],
+      "best_structure": "PDB:6BQG",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0007208 phospholipase C-activating serotonin receptor signaling pathway"
+      ],
+      "protein_diseases": [],
+      "method": "Super-PRED",
+      "score": 87.83,
+      "source_ref": "PlantaeDB (Super-PRED precomputed prediction probability, percent); https://plantaedb.com/compounds/2-methoxy-4-vinylphenol; accessed 2026-12-02"
+    },
+    {
+      "uniprot_id": "P20618",
+      "protein_name": "Proteasome subunit beta type-1",
+      "protein_acronym": "PSMB1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "syncytiotrophoblast"
+      ],
+      "best_structure": "PDB:5LE5",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0010498 proteasomal protein catabolic process"
+      ],
+      "protein_diseases": [],
+      "method": "Super-PRED",
+      "score": 87.46,
+      "source_ref": "PlantaeDB (Super-PRED precomputed prediction probability, percent); https://plantaedb.com/compounds/2-methoxy-4-vinylphenol; accessed 2026-12-02"
+    },
+    {
+      "uniprot_id": "Q16236",
+      "protein_name": "Nuclear factor erythroid 2-related factor 2",
+      "protein_acronym": "NFE2L2",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "neutrophil"
+      ],
+      "best_structure": "AlphaFold:AF-Q16236-F1",
+      "other_structures": [
+        "PDB:7X5G"
+      ],
+      "go_terms": [
+        "GO:0045893 positive regulation of DNA-templated transcription"
+      ],
+      "protein_diseases": [
+        "Immunodeficiency, developmental delay, and hypohomocysteinemia"
+      ],
+      "method": "Super-PRED",
+      "score": 85.2,
+      "source_ref": "PlantaeDB (Super-PRED precomputed prediction probability, percent); https://plantaedb.com/compounds/2-methoxy-4-vinylphenol; accessed 2026-12-02"
+    }
+  ]
+}

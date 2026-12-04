@@ -1,0 +1,228 @@
+{
+  "medicine": "",
+  "system": "Ayurveda",
+  "plant": "",
+  "plant_type": "",
+  "part_used": "",
+  "family": "",
+  "common_name": "",
+  "chemical_name": "γ-Tocopherol, O-methyl",
+  "smiles": "CC1=C(C=C2CCC(OC2=C1C)(C)CCCC(C)CCCC(C)CCCC(C)C)OC",
+  "pubchem_cid": "57978470",
+  "diseases": [],
+  "targets": [
+    {
+      "uniprot_id": "P31749",
+      "protein_name": "RAC-alpha serine/threonine-protein kinase",
+      "protein_acronym": "AKT1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [],
+      "best_structure": "PDB:3O96",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0004674 protein serine/threonine kinase activity"
+      ],
+      "protein_diseases": [
+        "Proteus syndrome"
+      ],
+      "method": "SwissTargetPrediction",
+      "score": 0.9930366117664609,
+      "source_ref": "SwissTargetPrediction (user-uploaded SwissTargetPrediction.csv, received 2026-12-03; input SMILES not in export; probability 0–1); doi:10.1093/nar/gkz382 | UniProt https://www.uniprot.org/uniprotkb/P31749/entry | https://www.rcsb.org/structure/3O96 | https://www.proteinatlas.org/ENSG00000142208-AKT1/single+cell | https://www.orpha.net/en/disease/gene/AKT1"
+    },
+    {
+      "uniprot_id": "Q13418",
+      "protein_name": "Integrin-linked protein kinase",
+      "protein_acronym": "ILK",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "smooth muscle cell"
+      ],
+      "best_structure": "PDB:9TPD",
+      "other_structures": [
+        "PDB:3REP"
+      ],
+      "go_terms": [
+        "GO:0019901 protein kinase binding"
+      ],
+      "protein_diseases": [],
+      "method": "SwissTargetPrediction",
+      "score": 0.9816349332905949,
+      "source_ref": "SwissTargetPrediction (user-uploaded SwissTargetPrediction.csv, received 2026-12-03; input SMILES not in export; probability 0–1); doi:10.1093/nar/gkz382 | UniProt https://www.uniprot.org/uniprotkb/Q13418/entry | https://www.rcsb.org/structure/9TPD | https://v24.proteinatlas.org/ENSG00000166333-ILK/single+cell"
+    },
+    {
+      "uniprot_id": "O60346",
+      "protein_name": "PH domain leucine-rich repeat-containing protein phosphatase 1",
+      "protein_acronym": "PHLPP1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "oligodendrocyte",
+        "oligodendrocyte precursor cell",
+        "astrocyte"
+      ],
+      "best_structure": "AlphaFold:AF-O60346-F1",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0051898 negative regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction"
+      ],
+      "protein_diseases": [],
+      "method": "SwissTargetPrediction",
+      "score": 0.9711326617727661,
+      "source_ref": "SwissTargetPrediction (user-uploaded SwissTargetPrediction.csv, received 2026-12-03; input SMILES not in export; probability 0–1); doi:10.1093/nar/gkz382 | UniProt https://www.uniprot.org/uniprotkb/O60346/entry | https://alphafold.ebi.ac.uk/entry/O60346 | https://v21.proteinatlas.org/ENSG00000081913-PHLPP1/single+cell+type"
+    },
+    {
+      "uniprot_id": "O75469",
+      "protein_name": "Nuclear receptor subfamily 1 group I member 2",
+      "protein_acronym": "NR1I2",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "enterocyte",
+        "hepatocyte"
+      ],
+      "best_structure": "PDB:1M13",
+      "other_structures": [
+        "PDB:8CCT"
+      ],
+      "go_terms": [
+        "GO:0004879 nuclear receptor activity"
+      ],
+      "protein_diseases": [],
+      "method": "SwissTargetPrediction",
+      "score": 0.9664848222750941,
+      "source_ref": "SwissTargetPrediction (user-uploaded SwissTargetPrediction.csv, received 2026-12-03; input SMILES not in export; probability 0–1); doi:10.1093/nar/gkz382 | UniProt https://www.uniprot.org/uniprotkb/O75469/entry | https://www.rcsb.org/structure/1M13 | https://www.proteinatlas.org/ENSG00000144852-NR1I2/summary"
+    },
+    {
+      "uniprot_id": "P49638",
+      "protein_name": "Alpha-tocopherol transfer protein",
+      "protein_acronym": "TTPA",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "hepatocyte"
+      ],
+      "best_structure": "PDB:1R5L",
+      "other_structures": [
+        "PDB:1OIZ"
+      ],
+      "go_terms": [
+        "GO:0008431 vitamin E binding"
+      ],
+      "protein_diseases": [
+        "Ataxia with vitamin E deficiency"
+      ],
+      "method": "SwissTargetPrediction",
+      "score": 0.9528843365916088,
+      "source_ref": "SwissTargetPrediction (user-uploaded SwissTargetPrediction.csv, received 2026-12-03; input SMILES not in export; probability 0–1); doi:10.1093/nar/gkz382 | UniProt https://www.uniprot.org/uniprotkb/P49638/entry | https://www.rcsb.org/structure/1R5L | https://www.proteinatlas.org/ENSG00000137561-TTPA | https://www.orpha.net/en/disease/gene/TTPA"
+    },
+    {
+      "uniprot_id": "P34972",
+      "protein_name": "Cannabinoid receptor 2",
+      "protein_acronym": "CNR2",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "B cell"
+      ],
+      "best_structure": "PDB:12JA",
+      "other_structures": [
+        "PDB:12IY"
+      ],
+      "go_terms": [
+        "GO:0004949 cannabinoid receptor activity"
+      ],
+      "protein_diseases": [],
+      "method": "SwissTargetPrediction",
+      "score": 0.9480162383124769,
+      "source_ref": "SwissTargetPrediction (user-uploaded SwissTargetPrediction.csv, received 2026-12-03; input SMILES not in export; probability 0–1); doi:10.1093/nar/gkz382 | UniProt https://www.uniprot.org/uniprotkb/P34972/entry | https://www.rcsb.org/structure/12JA | https://www.proteinatlas.org/ENSG00000188822-CNR2/single+cell"
+    },
+    {
+      "uniprot_id": "P21554",
+      "protein_name": "Cannabinoid receptor 1",
+      "protein_acronym": "CNR1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "inhibitory neuron",
+        "excitatory neuron"
+      ],
+      "best_structure": "PDB:5XRA",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0004949 cannabinoid receptor activity"
+      ],
+      "protein_diseases": [],
+      "method": "SwissTargetPrediction",
+      "score": 0.9480162383124769,
+      "source_ref": "SwissTargetPrediction (user-uploaded SwissTargetPrediction.csv, received 2026-12-03; input SMILES not in export; probability 0–1); doi:10.1093/nar/gkz382 | UniProt https://www.uniprot.org/uniprotkb/P21554/entry | https://www.rcsb.org/structure/5XRA | https://v23.proteinatlas.org/ENSG00000118432-CNR1/single+cell+type"
+    },
+    {
+      "uniprot_id": "P09211",
+      "protein_name": "Glutathione S-transferase P",
+      "protein_acronym": "GSTP1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "suprabasal keratinocyte",
+        "proximal tubular cell",
+        "squamous epithelial cell"
+      ],
+      "best_structure": "PDB:3GUS",
+      "other_structures": [
+        "PDB:5GSS"
+      ],
+      "go_terms": [
+        "GO:0004364 glutathione transferase activity"
+      ],
+      "protein_diseases": [],
+      "method": "SwissTargetPrediction",
+      "score": 0.9471812337420685,
+      "source_ref": "SwissTargetPrediction (user-uploaded SwissTargetPrediction.csv, received 2026-12-03; input SMILES not in export; probability 0–1); doi:10.1093/nar/gkz382 | UniProt https://www.uniprot.org/uniprotkb/P09211/entry | https://www.rcsb.org/structure/3GUS | https://v22.proteinatlas.org/ENSG00000084207-GSTP1/single+cell+type"
+    },
+    {
+      "uniprot_id": "P09917",
+      "protein_name": "Polyunsaturated fatty acid 5-lipoxygenase",
+      "protein_acronym": "ALOX5",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "neutrophil",
+        "microglial cell"
+      ],
+      "best_structure": "PDB:6N2W",
+      "other_structures": [
+        "PDB:7TTK"
+      ],
+      "go_terms": [
+        "GO:0004051 arachidonate 5-lipoxygenase activity"
+      ],
+      "protein_diseases": [],
+      "method": "SwissTargetPrediction",
+      "score": 0.9167658312430109,
+      "source_ref": "SwissTargetPrediction (user-uploaded SwissTargetPrediction.csv, received 2026-12-03; input SMILES not in export; probability 0–1); doi:10.1093/nar/gkz382 | UniProt https://www.uniprot.org/uniprotkb/P09917/entry | https://www.rcsb.org/structure/6N2W | https://v25.proteinatlas.org/ENSG00000012779-ALOX5"
+    },
+    {
+      "uniprot_id": "Q8NER1",
+      "protein_name": "Transient receptor potential cation channel subfamily V member 1",
+      "protein_acronym": "TRPV1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "nociceptor"
+      ],
+      "best_structure": "PDB:11CL",
+      "other_structures": [
+        "PDB:11CJ"
+      ],
+      "go_terms": [
+        "GO:0005262 calcium channel activity"
+      ],
+      "protein_diseases": [],
+      "method": "SwissTargetPrediction",
+      "score": 0.9124730703932538,
+      "source_ref": "SwissTargetPrediction (user-uploaded SwissTargetPrediction.csv, received 2026-12-03; input SMILES not in export; probability 0–1); doi:10.1093/nar/gkz382 | UniProt https://www.uniprot.org/uniprotkb/Q8NER1/entry | https://www.rcsb.org/structure/11CL | https://pmc.ncbi.nlm.nih.gov/articles/PMC8113129/"
+    }
+  ]
+}

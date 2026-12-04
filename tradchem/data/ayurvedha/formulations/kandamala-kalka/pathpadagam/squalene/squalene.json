@@ -1,0 +1,229 @@
+{
+  "medicine": "",
+  "system": "Ayurveda",
+  "plant": "Mollugo cerviana (L.) Ser.",
+  "plant_type": "herb",
+  "part_used": "whole plant",
+  "family": "Molluginaceae",
+  "common_name": "Pathpadagam",
+  "chemical_name": "Squalene",
+  "smiles": "CC(=CCC/C(=C/CC/C(=C/CC/C=C(/CC/C=C(/CCC=C(C)C)\\C)\\C)/C)/C)C",
+  "pubchem_cid": "638072",
+  "diseases": [],
+  "targets": [
+    {
+      "uniprot_id": "Q14534",
+      "protein_name": "Squalene monooxygenase",
+      "protein_acronym": "SQLE",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "esophageal apical cell",
+        "suprabasal keratinocyte"
+      ],
+      "best_structure": "PDB:6C6N",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0004506 squalene monooxygenase activity"
+      ],
+      "protein_diseases": [],
+      "method": "literature",
+      "score": "",
+      "source_ref": "doi:10.1073/pnas.1915923117"
+    },
+    {
+      "uniprot_id": "O76054",
+      "protein_name": "SEC14-like protein 2",
+      "protein_acronym": "SEC14L2",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "hepatocyte"
+      ],
+      "best_structure": "PDB:4OMK",
+      "other_structures": [
+        "PDB:4OMJ"
+      ],
+      "go_terms": [
+        "GO:0005543 phospholipid binding"
+      ],
+      "protein_diseases": [],
+      "method": "literature",
+      "score": "",
+      "source_ref": "doi:10.1016/j.jsb.2015.05.001"
+    },
+    {
+      "uniprot_id": "P25116",
+      "protein_name": "Proteinase-activated receptor 1",
+      "protein_acronym": "F2R",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "endothelial cell",
+        "fibroblast"
+      ],
+      "best_structure": "PDB:3VW7",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0015057 thrombin-activated receptor activity"
+      ],
+      "protein_diseases": [],
+      "method": "docking",
+      "score": -10.1,
+      "source_ref": "doi:10.1007/s40203-024-00217-0"
+    },
+    {
+      "uniprot_id": "Q01959",
+      "protein_name": "Sodium-dependent dopamine transporter",
+      "protein_acronym": "SLC6A3",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "dopaminergic neuron"
+      ],
+      "best_structure": "PDB:9JKJ",
+      "other_structures": [
+        "AlphaFold:AF-Q01959-F1"
+      ],
+      "go_terms": [
+        "GO:0005330 dopamine:sodium symporter activity"
+      ],
+      "protein_diseases": [
+        "Dopamine transporter deficiency syndrome"
+      ],
+      "method": "docking",
+      "score": -8.8,
+      "source_ref": "doi:10.1007/s40203-024-00217-0"
+    },
+    {
+      "uniprot_id": "P34998",
+      "protein_name": "Corticotropin-releasing hormone receptor 1",
+      "protein_acronym": "CRHR1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "corticotroph"
+      ],
+      "best_structure": "PDB:3EHS",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0043404 corticotropin-releasing hormone receptor activity"
+      ],
+      "protein_diseases": [],
+      "method": "docking",
+      "score": -8.7,
+      "source_ref": "doi:10.1007/s40203-024-00217-0"
+    },
+    {
+      "uniprot_id": "P04626",
+      "protein_name": "Receptor tyrosine-protein kinase erbB-2",
+      "protein_acronym": "ERBB2",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "breast glandular cell",
+        "type I alveolar cell"
+      ],
+      "best_structure": "PDB:2A91",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0004714 transmembrane receptor protein tyrosine kinase activity"
+      ],
+      "protein_diseases": [
+        "HER2-positive breast cancer"
+      ],
+      "method": "docking",
+      "score": -7.8,
+      "source_ref": "doi:10.1007/s40203-024-00217-0"
+    },
+    {
+      "uniprot_id": "Q02750",
+      "protein_name": "Dual specificity mitogen-activated protein kinase kinase 1",
+      "protein_acronym": "MAP2K1",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "monocyte",
+        "neutrophil"
+      ],
+      "best_structure": "PDB:1S9J",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0004708 MAP kinase kinase activity"
+      ],
+      "protein_diseases": [
+        "Cardiofaciocutaneous syndrome"
+      ],
+      "method": "docking",
+      "score": -7.3,
+      "source_ref": "doi:10.1007/s40203-024-00217-0"
+    },
+    {
+      "uniprot_id": "P00533",
+      "protein_name": "Epidermal growth factor receptor",
+      "protein_acronym": "EGFR",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "keratinocyte"
+      ],
+      "best_structure": "PDB:5EDP",
+      "other_structures": [
+        "PDB:5EDR"
+      ],
+      "go_terms": [
+        "GO:0005006 epidermal growth factor receptor activity"
+      ],
+      "protein_diseases": [
+        "Non-small cell lung cancer"
+      ],
+      "method": "docking",
+      "score": -6.8,
+      "source_ref": "doi:10.1007/s40203-024-00217-0"
+    },
+    {
+      "uniprot_id": "P37231",
+      "protein_name": "Peroxisome proliferator-activated receptor gamma",
+      "protein_acronym": "PPARG",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "adipocyte"
+      ],
+      "best_structure": "PDB:2Q5S",
+      "other_structures": [
+        "PDB:2HWQ"
+      ],
+      "go_terms": [
+        "GO:0004879 nuclear receptor activity"
+      ],
+      "protein_diseases": [
+        "Familial partial lipodystrophy type 3"
+      ],
+      "method": "docking",
+      "score": -75.9,
+      "source_ref": "doi:10.3390/molecules27206814"
+    },
+    {
+      "uniprot_id": "P20701",
+      "protein_name": "Integrin alpha-L",
+      "protein_acronym": "ITGAL",
+      "species": "Homo sapiens",
+      "taxon_id": 9606,
+      "cell_types": [
+        "neutrophil",
+        "natural killer cell",
+        "T cell"
+      ],
+      "best_structure": "PDB:1ZON",
+      "other_structures": [],
+      "go_terms": [
+        "GO:0007155 cell adhesion"
+      ],
+      "protein_diseases": [],
+      "method": "docking",
+      "score": -65.56,
+      "source_ref": "doi:10.3390/molecules27206814"
+    }
+  ]
+}
